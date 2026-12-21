@@ -1,6 +1,6 @@
 # karlmdavis/justdavis-karl
 
-_Last updated: 2026-12-20 06:04 UTC_
+_Last updated: 2026-12-21 06:07 UTC_
 
 ```mermaid
 xychart-beta
@@ -36,7 +36,7 @@ xychart-beta
 | 2026-09 | 0.2 | 0.2 | 0.6 | 0.6 |
 | 2026-10 | 0.3 | 0.3 | 0.8 | 0.9 |
 | 2026-11 | 0.1 | 0.1 | 0.8 | 0.9 |
-| 2026-12 | 0.2 | 0.2 | 0.8 | 1.0 |
+| 2026-12 | 0.2 | 0.2 | 0.7 | 0.9 |
 
 ## Current Totals
 

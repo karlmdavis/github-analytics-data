@@ -1,6 +1,6 @@
 # karlmdavis/kxml2
 
-_Last updated: 2026-12-20 06:04 UTC_
+_Last updated: 2026-12-21 06:07 UTC_
 
 ```mermaid
 xychart-beta

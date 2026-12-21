@@ -1,6 +1,6 @@
 # karlmdavis/xmlpull
 
-_Last updated: 2026-12-20 06:04 UTC_
+_Last updated: 2026-12-21 06:07 UTC_
 
 ```mermaid
 xychart-beta
@@ -36,7 +36,7 @@ xychart-beta
 | 2026-09 | 0.8 | 3.8 | 0.4 | 0.5 |
 | 2026-10 | 0.5 | 1.4 | 1.0 | 1.5 |
 | 2026-11 | 0.2 | 0.5 | 1.0 | 1.2 |
-| 2026-12 | 0.3 | 0.3 | 1.5 | 1.9 |
+| 2026-12 | 0.3 | 0.3 | 1.4 | 1.8 |
 
 ## Current Totals
 
