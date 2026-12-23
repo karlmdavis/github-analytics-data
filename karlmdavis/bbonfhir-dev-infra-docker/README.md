@@ -1,6 +1,6 @@
 # karlmdavis/bbonfhir-dev-infra-docker
 
-_Last updated: 2026-12-22 06:05 UTC_
+_Last updated: 2026-12-23 06:05 UTC_
 
 ```mermaid
 xychart-beta
@@ -20,7 +20,7 @@ xychart-beta
 xychart-beta
   title "Unique Clones per Month"
   x-axis ["2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"]
-  line [3, 10, 11, 4, 2, 6, 8, 12, 13, 8]
+  line [3, 10, 11, 4, 2, 6, 8, 12, 13, 10]
 ```
 
 ## Traffic
@@ -36,7 +36,7 @@ xychart-beta
 | 2026-09 | 0.0 | 0.0 | 0.3 | 0.3 |
 | 2026-10 | 0.0 | 0.0 | 0.4 | 0.5 |
 | 2026-11 | 0.0 | 0.0 | 0.4 | 0.6 |
-| 2026-12 | 0.0 | 0.0 | 0.4 | 0.4 |
+| 2026-12 | 0.0 | 0.0 | 0.5 | 0.5 |
 
 ## Current Totals
 
