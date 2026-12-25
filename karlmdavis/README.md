@@ -1,6 +1,6 @@
 # karlmdavis
 
-_Last updated: 2026-12-24 06:05 UTC_
+_Last updated: 2026-12-25 06:05 UTC_
 
 ## Unique Visitors per Day
 
@@ -124,8 +124,8 @@ _Last updated: 2026-12-24 06:05 UTC_
 | karlmdavis/datanucleus-test-jdo-1-to-n | 0.1 | 0.1 | 0.0 | 0.1 |
 | karlmdavis/dotfiles | 0.4 | 5.6 | 4.3 | 6.4 |
 | karlmdavis/eddy | 0.1 | 11.1 | 3.1 | 2.9 |
-| karlmdavis/fhir-benchmarks | 0.9 | 1.3 | 1.6 | 2.7 |
-| karlmdavis/github-analytics-data | 0.0 | 7.9 | 3.7 | 7.4 |
+| karlmdavis/fhir-benchmarks | 0.9 | 1.3 | 1.6 | 2.6 |
+| karlmdavis/github-analytics-data | 0.0 | 7.9 | 3.7 | 7.5 |
 | karlmdavis/hapi-fhir-jpaserver-starter | 0.1 | 0.2 | 0.1 | 0.1 |
 | karlmdavis/hello-rust-actix | 0.2 | 0.3 | 0.2 | 0.5 |
 | karlmdavis/jessentials | 0.3 | 0.5 | 0.5 | 0.7 |
@@ -172,8 +172,8 @@ _Last updated: 2026-12-24 06:05 UTC_
 | karlmdavis/datanucleus-test-jdo-1-to-n | 0.1 | 0.1 | 0.0 | 0.1 |
 | karlmdavis/dotfiles | 0.7 | 13.5 | 9.3 | 11.6 |
 | karlmdavis/eddy | 0.1 | 34.3 | 5.2 | 11.0 |
-| karlmdavis/fhir-benchmarks | 1.0 | 1.7 | 1.9 | 4.8 |
-| karlmdavis/github-analytics-data | 0.0 | 13.6 | 5.0 | 11.8 |
+| karlmdavis/fhir-benchmarks | 1.0 | 1.7 | 1.9 | 4.7 |
+| karlmdavis/github-analytics-data | 0.0 | 13.6 | 5.0 | 11.9 |
 | karlmdavis/hapi-fhir-jpaserver-starter | 0.1 | 0.2 | 0.1 | 0.1 |
 | karlmdavis/hello-rust-actix | 0.2 | 0.3 | 0.2 | 0.6 |
 | karlmdavis/jessentials | 0.6 | 0.7 | 0.6 | 0.8 |

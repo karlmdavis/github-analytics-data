@@ -1,6 +1,6 @@
 # karlmdavis/rps-tourney
 
-_Last updated: 2026-12-24 06:05 UTC_
+_Last updated: 2026-12-25 06:05 UTC_
 
 ```mermaid
 xychart-beta
