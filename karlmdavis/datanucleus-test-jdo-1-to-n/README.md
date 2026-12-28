@@ -1,6 +1,6 @@
 # karlmdavis/datanucleus-test-jdo-1-to-n
 
-_Last updated: 2026-12-27 06:04 UTC_
+_Last updated: 2026-12-28 06:07 UTC_
 
 ```mermaid
 xychart-beta
@@ -36,7 +36,7 @@ xychart-beta
 | 2026-09 | 0.0 | 0.0 | 0.1 | 0.1 |
 | 2026-10 | 0.0 | 0.0 | 0.0 | 0.0 |
 | 2026-11 | 0.0 | 0.0 | 0.0 | 0.0 |
-| 2026-12 | 0.0 | 0.0 | 0.2 | 0.2 |
+| 2026-12 | 0.0 | 0.0 | 0.1 | 0.1 |
 
 ## Current Totals
 

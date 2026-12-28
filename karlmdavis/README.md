@@ -1,6 +1,6 @@
 # karlmdavis
 
-_Last updated: 2026-12-27 06:04 UTC_
+_Last updated: 2026-12-28 06:07 UTC_
 
 ## Unique Visitors per Day
 
@@ -19,7 +19,7 @@ _Last updated: 2026-12-27 06:04 UTC_
 | karlmdavis/ansible-jenkins | 0.0 | 0.0 | 0.0 | 0.0 |
 | karlmdavis/ansible-role-acmetool | 0.0 | 0.0 | 0.0 | 0.0 |
 | karlmdavis/ansible-role-bind-dns | 0.2 | 0.1 | 0.1 | 0.1 |
-| karlmdavis/ansible-role-jenkins2 | 0.2 | 0.2 | 0.2 | 0.7 |
+| karlmdavis/ansible-role-jenkins2 | 0.2 | 0.2 | 0.2 | 0.8 |
 | karlmdavis/ansible-role-ldap | 0.0 | 0.0 | 0.0 | 0.1 |
 | karlmdavis/ansible-role-rcm-dotfiles | 0.0 | 0.0 | 0.1 | 0.2 |
 | karlmdavis/ansible-roles | 0.0 | 0.0 | 0.0 | 0.0 |
@@ -67,7 +67,7 @@ _Last updated: 2026-12-27 06:04 UTC_
 | karlmdavis/ansible-jenkins | 0.0 | 0.0 | 0.0 | 0.0 |
 | karlmdavis/ansible-role-acmetool | 0.0 | 0.0 | 0.0 | 0.0 |
 | karlmdavis/ansible-role-bind-dns | 0.2 | 0.1 | 0.1 | 0.2 |
-| karlmdavis/ansible-role-jenkins2 | 0.2 | 0.2 | 0.2 | 0.7 |
+| karlmdavis/ansible-role-jenkins2 | 0.2 | 0.2 | 0.2 | 0.8 |
 | karlmdavis/ansible-role-ldap | 0.0 | 0.1 | 0.0 | 0.1 |
 | karlmdavis/ansible-role-rcm-dotfiles | 0.0 | 0.0 | 0.1 | 0.2 |
 | karlmdavis/ansible-roles | 0.0 | 0.0 | 0.0 | 0.0 |
@@ -124,7 +124,7 @@ _Last updated: 2026-12-27 06:04 UTC_
 | karlmdavis/datanucleus-test-jdo-1-to-n | 0.1 | 0.1 | 0.0 | 0.1 |
 | karlmdavis/dotfiles | 0.4 | 5.6 | 4.3 | 6.2 |
 | karlmdavis/eddy | 0.1 | 11.1 | 3.1 | 2.9 |
-| karlmdavis/fhir-benchmarks | 0.9 | 1.3 | 1.6 | 2.6 |
+| karlmdavis/fhir-benchmarks | 0.9 | 1.3 | 1.6 | 2.7 |
 | karlmdavis/github-analytics-data | 0.0 | 7.9 | 3.7 | 7.6 |
 | karlmdavis/hapi-fhir-jpaserver-starter | 0.1 | 0.2 | 0.1 | 0.1 |
 | karlmdavis/hello-rust-actix | 0.2 | 0.3 | 0.2 | 0.5 |
@@ -139,7 +139,7 @@ _Last updated: 2026-12-27 06:04 UTC_
 | karlmdavis/ldap-plugin | 0.0 | 0.1 | 0.0 | 0.1 |
 | karlmdavis/lego-ev3dev-rs | 1.0 | 0.7 | 0.5 | 0.8 |
 | karlmdavis/liquibase | 0.1 | 0.1 | 0.0 | 0.2 |
-| karlmdavis/m2e-core | 0.2 | 0.3 | 0.2 | 0.6 |
+| karlmdavis/m2e-core | 0.2 | 0.3 | 0.2 | 0.7 |
 | karlmdavis/m2e-core-tests | 0.2 | 0.2 | 0.0 | 0.2 |
 | karlmdavis/obsidian-operator | 0.6 | 0.9 | 0.7 | 1.4 |
 | karlmdavis/perfect-note | 0.3 | 0.3 | 0.1 | 0.5 |
@@ -152,7 +152,7 @@ _Last updated: 2026-12-27 06:04 UTC_
 | karlmdavis/todoist-ai | 0.0 | 0.1 | 0.1 | 0.2 |
 | karlmdavis/usgs-water-api-java | 1.4 | 1.3 | 1.0 | 0.6 |
 | karlmdavis/workstation-base-ansible-role | 0.4 | 0.3 | 0.2 | 0.5 |
-| karlmdavis/xmlpull | 0.2 | 0.5 | 0.4 | 1.1 |
+| karlmdavis/xmlpull | 0.2 | 0.5 | 0.4 | 1.2 |
 
 ## Clones (avg/day)
 
@@ -163,21 +163,21 @@ _Last updated: 2026-12-27 06:04 UTC_
 | karlmdavis/ansible-jenkins | 0.1 | 0.1 | 0.1 | 0.0 |
 | karlmdavis/ansible-role-acmetool | 0.1 | 0.1 | 0.1 | 0.1 |
 | karlmdavis/ansible-role-bind-dns | 0.4 | 0.5 | 0.3 | 0.5 |
-| karlmdavis/ansible-role-jenkins2 | 0.7 | 1.0 | 1.1 | 2.4 |
+| karlmdavis/ansible-role-jenkins2 | 0.7 | 1.0 | 1.1 | 2.3 |
 | karlmdavis/ansible-role-ldap | 0.1 | 0.1 | 0.0 | 0.2 |
 | karlmdavis/ansible-role-rcm-dotfiles | 0.4 | 0.6 | 0.2 | 0.9 |
 | karlmdavis/ansible-roles | 0.2 | 0.1 | 0.0 | 0.1 |
 | karlmdavis/bbonfhir-dev-infra-docker | 0.3 | 0.3 | 0.2 | 0.5 |
 | karlmdavis/can-i-kayak-baltimore | 0.3 | 0.3 | 0.1 | 0.5 |
 | karlmdavis/datanucleus-test-jdo-1-to-n | 0.1 | 0.1 | 0.0 | 0.1 |
-| karlmdavis/dotfiles | 0.7 | 13.5 | 9.3 | 11.4 |
-| karlmdavis/eddy | 0.1 | 34.3 | 5.2 | 10.8 |
+| karlmdavis/dotfiles | 0.7 | 13.5 | 9.3 | 11.2 |
+| karlmdavis/eddy | 0.1 | 34.3 | 5.2 | 10.7 |
 | karlmdavis/fhir-benchmarks | 1.0 | 1.7 | 1.9 | 4.7 |
 | karlmdavis/github-analytics-data | 0.0 | 13.6 | 5.0 | 12.1 |
 | karlmdavis/hapi-fhir-jpaserver-starter | 0.1 | 0.2 | 0.1 | 0.1 |
 | karlmdavis/hello-rust-actix | 0.2 | 0.3 | 0.2 | 0.6 |
 | karlmdavis/jessentials | 0.6 | 0.7 | 0.6 | 0.8 |
-| karlmdavis/justdavis-ansible | 0.3 | 3.3 | 45.2 | 18.6 |
+| karlmdavis/justdavis-ansible | 0.3 | 3.3 | 45.2 | 18.5 |
 | karlmdavis/justdavis-finances | 49.4 | 26.4 | 0.0 | 0.0 |
 | karlmdavis/justdavis-karl | 0.9 | 1.5 | 0.4 | 0.9 |
 | karlmdavis/justdavis-puppet | 0.4 | 0.3 | 0.2 | 0.6 |
@@ -200,7 +200,7 @@ _Last updated: 2026-12-27 06:04 UTC_
 | karlmdavis/todoist-ai | 0.0 | 0.1 | 0.1 | 0.2 |
 | karlmdavis/usgs-water-api-java | 3.4 | 3.3 | 2.7 | 0.9 |
 | karlmdavis/workstation-base-ansible-role | 0.4 | 0.3 | 0.2 | 0.6 |
-| karlmdavis/xmlpull | 0.2 | 0.6 | 1.2 | 1.5 |
+| karlmdavis/xmlpull | 0.2 | 0.6 | 1.2 | 1.6 |
 
 ## Current Totals
 
