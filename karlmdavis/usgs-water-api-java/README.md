@@ -1,6 +1,6 @@
 # karlmdavis/usgs-water-api-java
 
-_Last updated: 2026-12-28 06:07 UTC_
+_Last updated: 2026-12-29 06:05 UTC_
 
 ```mermaid
 xychart-beta
