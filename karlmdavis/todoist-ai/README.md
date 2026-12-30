@@ -1,6 +1,6 @@
 # karlmdavis/todoist-ai
 
-_Last updated: 2026-12-29 06:05 UTC_
+_Last updated: 2026-12-30 06:05 UTC_
 
 ```mermaid
 xychart-beta
@@ -36,7 +36,7 @@ xychart-beta
 | 2026-09 | 0.0 | 0.0 | 0.2 | 0.2 |
 | 2026-10 | 0.3 | 0.3 | 0.1 | 0.1 |
 | 2026-11 | 0.3 | 0.3 | 0.2 | 0.2 |
-| 2026-12 | 0.2 | 0.2 | 0.3 | 0.3 |
+| 2026-12 | 0.2 | 0.2 | 0.2 | 0.3 |
 
 ## Current Totals
 
