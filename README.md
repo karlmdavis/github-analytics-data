@@ -1,6 +1,6 @@
 # GitHub Analytics
 
-_Last updated: 2026-12-31 06:05 UTC_
+_Last updated: 2027-01-01 06:05 UTC_
 
 ## Unique Visitors per Day
 
@@ -74,7 +74,7 @@ _Last updated: 2026-12-31 06:05 UTC_
 | karlmdavis/bbonfhir-dev-infra-docker | 0.0 | 0.0 | 0.0 | 0.0 |
 | karlmdavis/can-i-kayak-baltimore | 0.0 | 0.0 | 0.0 | 0.0 |
 | karlmdavis/datanucleus-test-jdo-1-to-n | 0.0 | 0.0 | 0.0 | 0.0 |
-| karlmdavis/dotfiles | 0.0 | 0.0 | 0.9 | 0.7 |
+| karlmdavis/dotfiles | 0.0 | 0.0 | 0.9 | 0.6 |
 | karlmdavis/eddy | 0.1 | 0.3 | 0.5 | 0.4 |
 | karlmdavis/fhir-benchmarks | 0.2 | 0.2 | 0.5 | 1.0 |
 | karlmdavis/github-analytics-data | 0.0 | 0.0 | 0.0 | 0.1 |
@@ -86,7 +86,7 @@ _Last updated: 2026-12-31 06:05 UTC_
 | karlmdavis/justdavis-karl | 0.0 | 0.1 | 0.1 | 0.2 |
 | karlmdavis/justdavis-puppet | 0.0 | 0.0 | 0.0 | 0.0 |
 | karlmdavis/kobjects | 0.0 | 0.1 | 0.0 | 0.1 |
-| karlmdavis/ksoap2-android | 1.8 | 1.5 | 1.2 | 0.4 |
+| karlmdavis/ksoap2-android | 1.8 | 1.5 | 1.2 | 0.5 |
 | karlmdavis/kxml2 | 0.3 | 0.1 | 0.1 | 0.0 |
 | karlmdavis/ldap-plugin | 0.0 | 0.0 | 0.0 | 0.0 |
 | karlmdavis/lego-ev3dev-rs | 0.0 | 0.0 | 0.0 | 0.0 |
@@ -129,7 +129,7 @@ _Last updated: 2026-12-31 06:05 UTC_
 | karlmdavis/hapi-fhir-jpaserver-starter | 0.1 | 0.2 | 0.1 | 0.1 |
 | karlmdavis/hello-rust-actix | 0.2 | 0.3 | 0.2 | 0.5 |
 | karlmdavis/jessentials | 0.3 | 0.5 | 0.5 | 0.8 |
-| karlmdavis/justdavis-ansible | 0.3 | 1.4 | 6.4 | 7.0 |
+| karlmdavis/justdavis-ansible | 0.3 | 1.4 | 6.4 | 6.9 |
 | karlmdavis/justdavis-finances | 19.0 | 10.2 | 0.0 | 0.0 |
 | karlmdavis/justdavis-karl | 0.6 | 0.5 | 0.4 | 0.8 |
 | karlmdavis/justdavis-puppet | 0.4 | 0.3 | 0.2 | 0.5 |
@@ -170,14 +170,14 @@ _Last updated: 2026-12-31 06:05 UTC_
 | karlmdavis/bbonfhir-dev-infra-docker | 0.3 | 0.3 | 0.2 | 0.5 |
 | karlmdavis/can-i-kayak-baltimore | 0.3 | 0.3 | 0.1 | 0.5 |
 | karlmdavis/datanucleus-test-jdo-1-to-n | 0.1 | 0.1 | 0.0 | 0.1 |
-| karlmdavis/dotfiles | 0.7 | 13.5 | 9.3 | 11.2 |
-| karlmdavis/eddy | 0.1 | 34.3 | 5.2 | 10.5 |
+| karlmdavis/dotfiles | 0.7 | 13.5 | 9.3 | 11.1 |
+| karlmdavis/eddy | 0.1 | 34.3 | 5.2 | 10.4 |
 | karlmdavis/fhir-benchmarks | 1.0 | 1.7 | 1.9 | 4.7 |
 | karlmdavis/github-analytics-data | 0.0 | 13.6 | 5.0 | 12.2 |
 | karlmdavis/hapi-fhir-jpaserver-starter | 0.1 | 0.2 | 0.1 | 0.1 |
 | karlmdavis/hello-rust-actix | 0.2 | 0.3 | 0.2 | 0.6 |
 | karlmdavis/jessentials | 0.6 | 0.7 | 0.6 | 0.9 |
-| karlmdavis/justdavis-ansible | 0.3 | 3.3 | 45.2 | 18.2 |
+| karlmdavis/justdavis-ansible | 0.3 | 3.3 | 45.2 | 18.1 |
 | karlmdavis/justdavis-finances | 49.4 | 26.4 | 0.0 | 0.0 |
 | karlmdavis/justdavis-karl | 0.9 | 1.5 | 0.4 | 1.0 |
 | karlmdavis/justdavis-puppet | 0.4 | 0.3 | 0.2 | 0.6 |
@@ -198,7 +198,7 @@ _Last updated: 2026-12-31 06:05 UTC_
 | karlmdavis/stockfighter-trades-solutions | 0.3 | 0.3 | 0.1 | 0.4 |
 | karlmdavis/test-repo-for-move | 0.3 | 0.2 | 0.1 | 0.5 |
 | karlmdavis/todoist-ai | 0.0 | 0.1 | 0.1 | 0.2 |
-| karlmdavis/usgs-water-api-java | 3.4 | 3.3 | 2.7 | 0.9 |
+| karlmdavis/usgs-water-api-java | 3.4 | 3.3 | 2.7 | 0.8 |
 | karlmdavis/workstation-base-ansible-role | 0.4 | 0.3 | 0.2 | 0.5 |
 | karlmdavis/xmlpull | 0.2 | 0.6 | 1.2 | 2.1 |
 
