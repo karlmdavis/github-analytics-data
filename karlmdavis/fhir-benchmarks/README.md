@@ -1,6 +1,6 @@
 # karlmdavis/fhir-benchmarks
 
-_Last updated: 2027-01-01 06:05 UTC_
+_Last updated: 2027-01-02 06:04 UTC_
 
 ```mermaid
 xychart-beta
@@ -36,7 +36,7 @@ xychart-beta
 | 2026-09 | 0.5 | 0.6 | 2.0 | 2.4 |
 | 2026-10 | 0.5 | 0.5 | 2.3 | 2.9 |
 | 2026-11 | 1.2 | 1.4 | 2.8 | 5.4 |
-| 2026-12 | 1.0 | 1.0 | 2.9 | 5.8 |
+| 2026-12 | 1.0 | 1.0 | 2.8 | 5.6 |
 
 ## Current Totals
 
